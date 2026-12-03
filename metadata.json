@@ -1,0 +1,6 @@
+{
+  "name": "Tenno Trade Ledger",
+  "description": "Warframe (warframe.market) の海外トレードを支援する定型文＆コマンド生成・プラチナ収支管理・グラフ分析・ウィッシュリストWebアプリ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
